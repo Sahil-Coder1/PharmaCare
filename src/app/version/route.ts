@@ -6,9 +6,13 @@ interface VersionResponse {
   releaseNotes?: string;
 }
 
-const CURRENT_VERSION = '0.2.6';
-const INSTALLER_FILENAME = 'PharmaCare Setup 0.2.6.exe';
-const RELEASE_NOTES = 'Latest PharmaCare v0.2.6 release.';
+const CURRENT_VERSION = '0.3.0';
+const INSTALLER_FILENAME = 'PharmaCare Setup 0.3.0.exe';
+const RELEASE_NOTES = [
+  '1. Manual buy list with quantity option',
+  '2. offline and online profit',
+  '3. Bug Fix',
+].join('\n');
 
 export async function GET(request: NextRequest) {
   const origin = request.nextUrl.origin;
