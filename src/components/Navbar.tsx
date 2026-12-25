@@ -27,7 +27,7 @@ const Navbar: React.FC<NavbarProps> = ({ onDownloadClick }) => {
             Features
           </a>
           <a 
-            href="/PharmaCare Setup 0.3.0.exe" 
+            href="https://github.com/Sahil-Coder1/PharmaCare/releases/download/v0.3.1/PharmaCare.Setup.0.3.1.exe" 
             download
             onClick={onDownloadClick}
             className="bg-gradient-to-r from-sky-600 to-teal-600 hover:from-sky-500 hover:to-teal-500 text-white px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all duration-150"
